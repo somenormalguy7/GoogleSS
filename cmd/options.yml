@@ -1,0 +1,12 @@
+CommandService: "Google"
+FileSystemService: "Microsoft"
+GoogleServiceAccountKey : "1234567890"
+GoogleSheetID: "0987654321"
+GoogleDriveID: "1234554321"
+MicrosoftTenantID: "567890098765"
+MicrosoftClientID: "098765567890"
+MicrosoftClientSecret: "1234509876"
+MicrosoftSiteID: "0987612345"
+#RowId: 1 # optional
+#Proxy: "http://127.0.0.1:8080" # optional
+Verbose: true # optional
